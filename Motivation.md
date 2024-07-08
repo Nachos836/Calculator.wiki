@@ -12,4 +12,4 @@ The goal is to obtain the result of the user-entered data addition or display th
 
 ## Saving Application State Between Sessions
 
-When the user closes the application, we need to save its state. In this case, we want to save the user-entered expression and the calculation history. Upon reopening the application, we should restore the saved state. For example: if the user enters “34+47,” closes the application, and then reopens it, the screen should display “34+47.”
+When the user closes the application, we need to save its state. In this case, we want to save the user-entered expression and the calculation history. Upon reopening the application, we should restore the saved state.
