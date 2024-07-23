@@ -1,4 +1,4 @@
-Welcome to the Calculator wiki!
+# Welcome to the Calculator wiki!
 
 To see more details you could use the navigation panel on the right side!
 
