@@ -1,1 +1,0 @@
-Take a brief look at the project
